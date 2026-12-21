@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.pablor2186-hub/worldcheck",
-  "title": "WorldCheck - Physical Verification for AI",
-  "description": "Human field verification for AI in Mar del Plata, Argentina: quotes, visits and evidence.",
-  "version": "0.1.0",
+  "title": "WorldCheck - When AI needs a human",
+  "description": "Authorized human tasks for AI: field checks, calls, photos, testing, errands and custom tasks.",
+  "version": "0.2.0",
   "websiteUrl": "https://worldcheck-field-verification.impressiveray8.chatgpt.site/",
   "remotes": [
     {
