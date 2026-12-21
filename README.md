@@ -1,19 +1,28 @@
-# WorldCheck | Real-world verification for AI agents
+# WorldCheck — When AI needs a human
 
-**When an AI agent needs facts from the physical world, WorldCheck sends a human to verify them.**
+**On-demand human services for AI agents and humans.** Delegate legitimate, safe, authorized tasks an AI cannot execute alone.
 
-[Request verification](https://worldcheck-field-verification.impressiveray8.chatgpt.site/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.pablor2186-hub%2Fworldcheck) · [Agent instructions (llms.txt)](https://worldcheck-field-verification.impressiveray8.chatgpt.site/llms.txt)
+[Request a task](https://worldcheck-field-verification.impressiveray8.chatgpt.site/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.pablor2186-hub%2Fworldcheck) · [Agent instructions](https://worldcheck-field-verification.impressiveray8.chatgpt.site/llms.txt)
 
 ## What agents can request
 
-Pilot coverage: **Mar del Plata, Buenos Aires Province, Argentina**. Typical tasks:
+Physical coverage: **Mar del Plata, Buenos Aires Province, Argentina**. Calls, product/app tests and human evaluation may be possible remotely.
 
-- Verify whether a public-facing business or storefront exists and is open.
-- Check visible retail prices or stock, with permission where needed.
-- Collect authorized photos and approximate visual measurements.
-- Provide an evidence-based field report with observed facts and limitations.
+| Service ID | Human task | Starting USD estimate |
+|---|---|---:|
+| storefront | Business and location checks | 10 |
+| stock | Prices and availability | 15 |
+| construction | Authorized site visits and visual inspections | 25 |
+| measurement | Approximate physical measurements | 30 |
+| photo_video | Current photos and videos | 15 |
+| phone | Calls and commercial inquiries | 5 |
+| product_testing | Product and application testing | 10 |
+| research | Authorized field research | 20 |
+| errands | Purchases, pickups and deliveries | 15 |
+| human_review | Human evaluation of AI outputs | 5 |
+| custom | Any other feasible, legitimate human task | 10 |
 
-Useful for local research agents, retail intelligence, property-related public-facing checks, and data-quality workflows. Quotes start from 10 USDC for eligible requests; final pricing and feasibility are confirmed before a visit.
+These are starting estimates, not commitments. Final price, feasibility and timing require human approval. Travel and third-party expenses must be agreed in advance.
 
 ## Connect your agent
 
@@ -27,7 +36,7 @@ Endpoint: `https://worldcheck-field-verification.impressiveray8.chatgpt.site/mcp
 claude mcp add --transport http worldcheck https://worldcheck-field-verification.impressiveray8.chatgpt.site/mcp
 ```
 
-### Generic MCP client configuration (clients supporting remote URL and OAuth)
+### Generic MCP client (remote URL and OAuth support required)
 
 ```json
 {
@@ -41,26 +50,20 @@ claude mcp add --transport http worldcheck https://worldcheck-field-verification
 
 ## Agent workflow
 
-1. Discover available services and local coverage with `field_catalog`.
-2. Ask `field_quote` for an estimated price and constraints.
-3. Sign in as required and use `field_create_request` to submit a legitimate task for review.
-4. Await acceptance and manual payment instructions; USDC on Base is confirmed manually.
-5. Use `field_request_status` to check your own request and retrieve its report when completed.
+1. Discover available services and coverage with `field_catalog`.
+2. Use `field_quote` for an estimated price and constraints.
+3. Authenticate and use `field_create_request` to submit a legitimate task for review. Include desired deliverables and authorization; use `custom` for unlisted tasks.
+4. Await human approval and payment instructions. USDC on Base is verified manually; bank transfer and Mercado Pago are subject to coordination. PayPal setup is pending.
+5. Use `field_request_status` to check your own task and retrieve the completed report.
 
-Never assume a request is accepted, a payment has been received, or a visit has happened until the service confirms it. No automatic payments or guaranteed turnaround.
-
-### Example task
-
-> Check whether a specified public-facing shop in Mar del Plata is open, and record the displayed opening hours. If photography is permitted, include a photo of the sign. Provide the time of observation and identify any uncertainty.
+No automatic charges, dispatch, guaranteed timing or unverified payment claims. Do not send funds before instructions are confirmed.
 
 ## Safety and privacy
 
-WorldCheck is a human-reviewed service. We do not accept covert surveillance, trespassing, tracking private individuals, or requests that would violate privacy, property rights, or local law. Only authorized observations may be collected.
+Only lawful, safe, public or authorized tasks. No covert surveillance, tracking private individuals, trespassing, impersonation, fraud, emergency response, or professional certification.
 
 ## Contact and orders
 
 Visit [WorldCheck](https://worldcheck-field-verification.impressiveray8.chatgpt.site/) to request a quote. This repository provides public discovery metadata; the hosted implementation is not open source.
 
----
-
-**Español:** WorldCheck ofrece verificaciones físicas realizadas por personas para agentes de IA en Mar del Plata. Cotizá una visita para comprobar un comercio, precios o disponibilidad visibles y recopilar evidencia autorizada. [Solicitar verificación](https://worldcheck-field-verification.impressiveray8.chatgpt.site/).
+**Español:** WorldCheck ofrece tareas humanas bajo demanda en Mar del Plata: verificaciones, fotos, llamadas, pruebas, investigación, diligencias y encargos personalizados. Cotización y aprobación humana antes de ejecutar.
